@@ -7,6 +7,7 @@ WHERE oi.order_id IS NULL;
 
 
 --EMAIL 1 page 15 week 11 s1
-SELECT 
+SELECT menu_items m LEFT JOIN order_items oi ON m.itemn_id = oi.item_id 
+WHERE oi.order_id IS NOT NULL;
 --Email 2
---
+--SELECT M
